@@ -1,0 +1,12 @@
+# CipherVault - Local Password Manager
+# Core crypto dependency
+cryptography>=42.0.0
+
+# Testing
+pytest>=8.0.0
+
+# Optional: clipboard support (cross-platform)
+pyperclip>=1.8.0
+
+# GUI Toolkit
+PySide6>=6.6.0
